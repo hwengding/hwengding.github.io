@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>亿同看gtv_亿同看gtv官网_亿同看gtv视频平台</title>
+<meta name="description" content="亿同看gtv官方网站，专注家庭多屏互动与高清视频内容，为创作者与企业搭建值得信赖的品质内容生态，持续运营的原创视频社区品牌。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c2a4a'/%3E%3Cpath d='M24 20l22 12-22 12z' fill='%23ffb545'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#101b33;
+  --navy2:#1c2a4a;
+  --ink:#0d1526;
+  --amber:#ffb545;
+  --amber-d:#e8942b;
+  --sky:#7fb6e8;
+  --paper:#f4f6fa;
+  --card:#ffffff;
+  --line:#dde4ef;
+  --muted:#5c6b83;
+  --maxw:1180px;
+  --stick:96px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+section{scroll-margin-top:var(--stick)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(22px,3vw,30px);margin-bottom:8px}
+h3{font-size:18px;margin-bottom:6px}
+.section{padding:56px 0}
+.section.alt{background:#fff}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--amber-d);text-transform:uppercase;margin-bottom:10px}
+.lead{color:var(--muted);max-width:62ch;font-size:15.5px}
+.kw{color:var(--navy);font-weight:700;background:linear-gradient(transparent 62%,rgba(255,181,69,.45) 62%)}
+.sect-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:700;font-size:14px;transition:.2s;border:1.5px solid transparent}
+.btn-primary{background:var(--amber);color:var(--navy)}
+.btn-primary:hover{background:var(--amber-d);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--navy)}
+.btn-ghost:hover{border-color:var(--navy);transform:translateY(-2px)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--navy2);transform:translateY(-2px)}
+
+/* ===== 吸顶：公告 + 页头 ===== */
+.stick-top{position:sticky;top:0;z-index:60;box-shadow:0 6px 24px rgba(16,27,51,.08)}
+.announce{
+  background:linear-gradient(90deg,var(--navy2),var(--navy));
+  color:#fff;font-size:13px;line-height:1.5;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;padding:8px 20px}
+.announce .tag{background:var(--amber);color:var(--navy);font-size:11px;font-weight:800;padding:2px 8px;border-radius:4px;flex:none}
+.announce .roll{overflow:hidden;flex:1;white-space:nowrap;text-overflow:ellipsis}
+.announce .roll b{color:var(--amber)}
+header.site-head{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;gap:24px;padding:12px 20px;max-width:var(--maxw);margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:20px;height:20px}
+.brand-txt b{display:block;font-size:17px;letter-spacing:.02em;color:var(--navy);line-height:1.2}
+.brand-txt span{font-size:10.5px;letter-spacing:.22em;color:var(--muted);font-weight:600}
+nav.main-nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}
+nav.main-nav a{padding:8px 13px;border-radius:8px;font-size:14.5px;font-weight:600;color:#37455c;transition:.18s}
+nav.main-nav a:hover{background:var(--paper);color:var(--navy)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{display:flex;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;gap:6px}
+.search-box svg{width:16px;height:16px;flex:none;color:var(--muted)}
+.search-box input{border:none;background:none;outline:none;font-size:13.5px;width:132px;color:var(--ink)}
+.search-box button{background:var(--navy);color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);place-items:center;background:#fff}
+.burger span{display:block;width:18px;height:2px;background:var(--navy);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--navy);transition:.2s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:13px 20px;border-bottom:1px solid #eef2f8;font-weight:600;font-size:15px}
+.search-feedback{font-size:13px;color:var(--amber-d);font-weight:600;min-height:0;padding:0 20px}
+.search-feedback:not(:empty){padding:8px 20px 12px}
+
+/* ===== 首屏：4:6 大幅图文 ===== */
+.hero{background:linear-gradient(160deg,#101b33 0%,#1c2a4a 58%,#223557 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,181,69,.22),transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:44px;align-items:center;padding:56px 0 60px;position:relative;z-index:2}
+.hero-copy h1{font-size:clamp(28px,4.4vw,46px);margin-bottom:16px}
+.hero-copy h1 em{font-style:normal;color:var(--amber)}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;background:rgba(255,181,69,.14);border:1px solid rgba(255,181,69,.4);color:var(--amber);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero-copy p{color:#c9d5e8;font-size:15.5px;margin-bottom:22px}
+.hero-copy p b{color:#fff}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-top:1px solid rgba(255,255,255,.14);padding-top:22px}
+.hero-stats b{display:block;font-size:clamp(20px,2.6vw,28px);color:var(--amber);letter-spacing:-.02em}
+.hero-stats span{font-size:12.5px;color:#a9bad4}
+.hero-media{position:relative}
+.hero-media img{border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.42);aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-play{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:10px;background:rgba(13,21,38,.72);backdrop-filter:blur(6px);color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600}
+.hero-play i{width:26px;height:26px;border-radius:50%;background:var(--amber);display:grid;place-items:center;flex:none}
+.hero-play i svg{width:11px;height:11px;color:var(--navy);margin-left:1px}
+.hero-chip{position:absolute;right:-10px;top:-14px;background:var(--amber);color:var(--navy);font-size:12px;font-weight:800;padding:7px 14px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+
+/* ===== 焦点 + 视频列表 ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px}
+.focus-card{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:.22s}
+.focus-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(16,27,51,.12)}
+.focus-card figure{position:relative}
+.focus-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.focus-card .badge{position:absolute;left:14px;top:14px;background:var(--amber);color:var(--navy);font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:6px}
+.focus-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.focus-body p{font-size:14.5px;color:var(--muted)}
+.meta-row{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);align-items:center}
+.meta-row b{color:var(--navy)}
+.video-list{display:flex;flex-direction:column;gap:12px}
+.v-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px;transition:.18s}
+.v-item:hover{border-color:var(--sky);transform:translateX(4px)}
+.v-item .v-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.v-item h4{font-size:15.5px;line-height:1.45;margin-bottom:4px}
+.v-item h4 a:hover{color:var(--amber-d)}
+.v-item .v-desc{font-size:13.5px;color:var(--muted);margin-bottom:8px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:11.5px;color:#3d5a80;background:#e9f1fb;padding:2px 9px;border-radius:999px;font-weight:600}
+.tag.amber{background:#fff2dc;color:#9a6413}
+.v-acts{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.act{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:var(--muted);padding:4px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;transition:.15s}
+.act:hover{border-color:var(--amber);color:var(--navy)}
+.act.on{background:#fff2dc;border-color:var(--amber);color:#8a5a10;font-weight:700}
+.act svg{width:13px;height:13px}
+
+/* ===== 关键词解析 ===== */
+.explain{background:linear-gradient(180deg,#fff,#f7f9fc);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.explain-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;margin-top:8px}
+.explain-col p{font-size:15px;color:#33415a;margin-bottom:14px}
+.explain-col h3{color:var(--navy);margin-top:20px}
+.pull-quote{border-left:4px solid var(--amber);background:#fff;padding:18px 22px;border-radius:0 12px 12px 0;font-size:15px;color:var(--navy);margin:18px 0}
+.pull-quote b{color:var(--amber-d)}
+.stat-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+.stat-strip div{background:var(--navy);color:#fff;border-radius:12px;padding:16px}
+.stat-strip b{display:block;font-size:22px;color:var(--amber)}
+.stat-strip span{font-size:12px;color:#b9c7dd}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.topic-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.topic-card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;padding:0;overflow:hidden;border:none;background:var(--navy);color:#fff}
+.topic-card.wide img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
+.topic-card.wide .tw-body{padding:26px 26px 26px 0}
+.topic-card.wide h3{color:#fff}
+.topic-card.wide p{color:#c4d1e6;font-size:14.5px}
+.topic-card.wide .tl{border-top-color:rgba(255,255,255,.16)}
+.topic-card.wide .tl li{color:#dbe4f2}
+.topic-card.wide .tl li::before{background:var(--amber)}
+.topic-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.state{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fff2dc;color:#94610f;flex:none}
+.state.live{background:#e3f5ea;color:#1c7a48}
+.topic-card p{font-size:14px;color:var(--muted)}
+.tl{list-style:none;border-top:1px dashed var(--line);padding-top:12px;display:flex;flex-direction:column;gap:9px}
+.tl li{font-size:13.8px;color:#3c4a62;padding-left:16px;position:relative}
+.tl li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--sky)}
+
+/* ===== 创作者 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.author{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;transition:.2s;display:flex;flex-direction:column;align-items:center;gap:8px}
+.author:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(16,27,51,.1);border-color:var(--sky)}
+.avatar{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:800;color:#fff;flex:none;letter-spacing:0}
+.av1{background:linear-gradient(135deg,#2c5c9e,#7fb6e8)}
+.av2{background:linear-gradient(135deg,#e8942b,#ffcf82)}
+.av3{background:linear-gradient(135deg,#1f7a5a,#6cc9a4)}
+.av4{background:linear-gradient(135deg,#5a3e8e,#a58ad6)}
+.av5{background:linear-gradient(135deg,#b8453f,#e88b6a)}
+.av6{background:linear-gradient(135deg,#1c2a4a,#4a6da8)}
+.author h3{font-size:16.5px;margin-top:4px}
+.author .field{font-size:12.5px;color:var(--amber-d);font-weight:700;letter-spacing:.03em}
+.author p{font-size:13.5px;color:var(--muted);line-height:1.65}
+.author .nums{display:flex;gap:16px;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px;width:100%;justify-content:center;margin-top:4px}
+.author .nums b{color:var(--navy);display:block;font-size:14.5px}
+.author .more{margin-top:6px;font-size:12.5px;font-weight:700;color:var(--navy);border-bottom:1.5px solid var(--amber);padding-bottom:1px}
+
+/* ===== 评论（双列短评） ===== */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.cmt-top{display:flex;align-items:center;gap:10px}
+.cmt-top .avatar{width:38px;height:38px;font-size:15px}
+.cmt-top b{font-size:14.5px;display:block;line-height:1.3}
+.cmt-top small{font-size:11.5px;color:var(--muted)}
+.cmt p{font-size:14px;color:#37455c}
+.cmt .stars{color:var(--amber);font-size:12.5px;letter-spacing:2px}
+.cmt .help{font-size:12px;color:var(--muted);display:flex;gap:12px;align-items:center;border-top:1px dashed var(--line);padding-top:9px}
+.cmt .help button{font-size:12px;color:var(--muted)}
+.cmt .help button:hover{color:var(--amber-d)}
+
+/* ===== 榜单 ===== */
+.rank-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank-col{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.rank-col h3{display:flex;align-items:center;gap:8px;font-size:16px;margin-bottom:14px}
+.rank-col h3 i{width:24px;height:24px;border-radius:7px;background:var(--navy);color:var(--amber);display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:800}
+.rank-col ol{list-style:none;display:flex;flex-direction:column;gap:10px}
+.rank-col li{display:flex;gap:10px;align-items:baseline;font-size:13.8px}
+.rank-col li .no{font-weight:800;color:var(--amber-d);width:16px;flex:none;font-size:13px}
+.rank-col li .t{flex:1;color:#33415a;min-width:0}
+.rank-col li .s{font-size:12px;color:var(--muted);flex:none}
+
+/* ===== FAQ ===== */
+.faq{max-width:900px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.faq summary{padding:15px 20px;font-weight:700;font-size:15px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;list-style:none;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:20px;color:var(--amber-d);font-weight:400;line-height:1;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 20px 16px;font-size:14px;color:var(--muted)}
+
+/* ===== 动态 + 合作 ===== */
+.news-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:26px}
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{display:grid;grid-template-columns:74px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.news-item time{font-size:12.5px;color:var(--muted);display:block;font-weight:700}
+.news-item b{display:block;font-size:15px;margin-bottom:3px;color:var(--navy)}
+.news-item p{font-size:13.5px;color:var(--muted)}
+.partner-box{background:var(--navy);color:#fff;border-radius:18px;padding:26px}
+.partner-box h3{color:#fff;font-size:17px;margin-bottom:6px}
+.partner-box>p{color:#b7c6de;font-size:13.5px;margin-bottom:18px}
+.partner-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.partner-list span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:9px;padding:10px;font-size:13px;font-weight:600;text-align:center;color:#e3ebf8}
+
+/* ===== 投稿 / 联系 ===== */
+.cta{background:linear-gradient(120deg,var(--amber) 0%,#ffd08a 100%);border-radius:20px;padding:38px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.cta h2{color:var(--navy);margin-bottom:6px}
+.cta p{color:#4a3a1a;font-size:14.5px;max-width:56ch}
+.cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ===== 页脚 ===== */
+footer.site-foot{background:var(--ink);color:#b6c3d8;padding:52px 0 28px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px}
+.foot-brand .brand-txt b{color:#fff}
+.foot-brand .brand-txt span{color:#8496b1}
+.foot-brand p{font-size:13.5px;margin-top:14px;line-height:1.8;max-width:34ch}
+.foot-col h4{font-size:14px;color:#fff;margin-bottom:12px}
+.foot-col a{display:block;font-size:13.5px;padding:4px 0;color:#a8b6cc}
+.foot-col a:hover{color:var(--amber)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#7e8fa8}
+
+/* toast & modal */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--navy);color:#fff;padding:11px 22px;border-radius:10px;font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(13,21,38,.62);display:none;align-items:center;justify-content:center;padding:20px;z-index:180}
+.modal-mask.open{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;position:relative;max-height:86vh;overflow:auto}
+.modal h3{margin-bottom:10px}
+.modal p{font-size:14px;color:var(--muted);margin-bottom:8px}
+.modal .close{position:absolute;right:14px;top:12px;font-size:24px;line-height:1;color:var(--muted)}
+.modal .close:hover{color:var(--ink)}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:14px;margin-bottom:10px;font-family:inherit;outline:none}
+.modal input:focus,.modal textarea:focus{border-color:var(--sky)}
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(16,27,51,.28);opacity:0;pointer-events:none;transition:.25s;z-index:120}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--amber);color:var(--navy)}
+#toTop svg{width:18px;height:18px}
+
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:30px;padding:38px 0 44px}
+  .hero-media img{aspect-ratio:16/9}
+  .focus-grid,.explain-grid,.news-grid,.author-grid,.rank-wrap{grid-template-columns:1fr}
+  .author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic-grid{grid-template-columns:1fr}
+  .topic-card.wide{grid-template-columns:1fr}
+  .topic-card.wide .tw-body{padding:0 22px 24px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:28px}
+}
+@media (max-width:760px){
+  nav.main-nav,.search-box{display:none}
+  .burger{display:grid}
+  .comment-grid,.author-grid,.partner-list,.stat-strip,.hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .section{padding:40px 0}
+  .announce .wrap{flex-wrap:wrap;gap:6px}
+  .announce .roll{white-space:normal}
+  .news-item{grid-template-columns:1fr;gap:4px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-top">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="roll">「亿同看gtv」2026 冬季高清专区上线，新增 <b>126 部</b>原创纪实与家庭影像；12 月创作者扶持计划报名同步开启。</div>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="亿同看gtv官方网站首页">
+        <span class="brand-mark">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 7l15 9-15 9z" fill="#ffb545"/></svg>
+        </span>
+        <span class="brand-txt">
+          <b>亿同看gtv</b>
+          <span>官方视频平台</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#focus">焦点内容</a>
+        <a href="#explain">品牌解读</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索内容 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#focus">焦点内容</a>
+      <a href="#explain">品牌解读</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#reviews">用户口碑</a>
+      <a href="#rank">数据榜单</a>
+      <a href="#faq">帮助中心</a>
+    </div>
+    <div class="search-feedback" id="searchFeedback"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge">家庭多屏 · 官方高清 · 品牌生态</span>
+          <h1 id="hero-title">亿同看gtv：<em>一家人同看</em>的高品质视频官网</h1>
+          <p>作为深耕家庭观影与多屏互动的视频品牌，<b>亿同看gtv 官方网站</b>把原创节目、纪录片、生活影像与创作者社区放进同一块屏幕，为每个家庭提供值得信赖的精品内容与持续陪伴。</p>
+          <div class="hero-btns">
+            <a class="btn btn-primary" href="#focus">进入焦点内容
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#topics" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.34)">看本月专题</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>3.8 万+</b><span>已上线精品视频</span></div>
+            <div><b>640 万</b><span>家庭用户共同选择</span></div>
+            <div><b>4.9 / 5</b><span>平台口碑评分</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <span class="hero-chip">本周主推 · 高清 4K</span>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2317263f'/%3E%3Cstop offset='0.55' stop-color='%232c4a72'/%3E%3Cstop offset='1' stop-color='%23e8942b'/%3E%3C/linearGradient%3E%3ClinearGradient id='tv' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23bfe0ff'/%3E%3Cstop offset='1' stop-color='%236b9fd4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23bg)'/%3E%3Ccircle cx='640' cy='110' r='190' fill='%23ffb545' opacity='0.16'/%3E%3Ccircle cx='120' cy='420' r='150' fill='%237fb6e8' opacity='0.14'/%3E%3Crect x='150' y='130' width='500' height='300' rx='18' fill='%230d1526' opacity='0.55'/%3E%3Crect x='168' y='148' width='464' height='248' rx='10' fill='url(%23tv)'/%3E%3Cpath d='M168 300 Q300 240 430 290 T632 268 L632 386 Q400 400 168 386 Z' fill='%232c5c9e' opacity='0.75'/%3E%3Ccircle cx='556' cy='210' r='30' fill='%23ffd08a' opacity='0.9'/%3E%3Cpath d='M400 148 L400 40 M340 40 L460 40' stroke='%23101b33' stroke-width='9' fill='none'/%3E%3Crect x='120' y='430' width='560' height='14' rx='7' fill='%23ffb545' opacity='0.55'/%3E%3Cg fill='%23ffffff' opacity='0.85'%3E%3Ccircle cx='246' cy='430' r='10'/%3E%3Ccircle cx='300' cy='430' r='10'/%3E%3Ccircle cx='354' cy='430' r='10'/%3E%3C/g%3E%3C/svg%3E" alt="亿同看gtv家庭客厅大屏观影主视觉画面" width="800" height="500">
+          <span class="hero-play"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg></i>《我们一家人的这一年》预告 · 02:14</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点内容 + 热门视频流 -->
+  <section class="section" id="focus">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Focus · 焦点推荐</span>
+          <h2>本周在亿同看gtv上，值得一家人坐下来一起看的</h2>
+          <p class="lead">由官方编辑部与社区创作者共同挑选：既有品牌原创纪录长片，也有来自真实家庭的日常影像，凑成一份属于 12 月的观影清单。</p>
+        </div>
+        <a class="btn btn-ghost" href="#rank">查看完整榜单</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <figure>
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f4ede0'/%3E%3Cstop offset='1' stop-color='%23e5c9a1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Crect x='70' y='90' width='300' height='270' rx='8' fill='%23c8a06a' opacity='0.5'/%3E%3Crect x='110' y='130' width='220' height='190' rx='6' fill='%23fff8ec'/%3E%3Cpath d='M330 90 L470 60 L470 400 L330 360 Z' fill='%239a7a4e' opacity='0.55'/%3E%3Ccircle cx='580' cy='170' r='62' fill='%23e8942b' opacity='0.85'/%3E%3Cpath d='M540 290 q60 -46 130 0 v120 h-130 z' fill='%232c5c9e' opacity='0.7'/%3E%3Cpath d='M470 380 h280' stroke='%23805d33' stroke-width='7'/%3E%3Cg stroke='%239a7a4e' stroke-width='5' opacity='0.6'%3E%3Cpath d='M470 330 v60M520 315 v75M620 320 v70M700 340 v50'/%3E%3C/g%3E%3C/svg%3E" alt="纪录片《我们一家人的这一年》温暖客厅场景海报" width="800" height="450">
+            <span class="badge">官方原创</span>
+          </figure>
+          <div class="focus-body">
+            <h3>《我们一家人的这一年》：把镜头交给客厅</h3>
+            <p>时长 78 分钟的品牌纪录片，跟拍六个普通家庭从除夕到年末的相聚时刻。片中所有素材由家庭自摄上传，再经官方后期团队调色与声音修复，保留真实颗粒，也呈现影院级高清质感。</p>
+            <div class="meta-row">
+              <span><b>亿同看gtv 原创工作室</b></span>
+              <span>播放 48.2 万</span>
+              <span>点赞 3.1 万</span>
+              <span>收藏 1.4 万</span>
+            </div>
+            <div class="v-acts">
+              <button class="act like" data-count="31200" data-type="like">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H4a1 1 0 01-1-1v-7a1 1 0 011-1h3zm0 0l4-8a2 2 0 013 2v4h5a2 2 0 012 2.3l-1.4 7A2 2 0 0116.6 20H7"/></svg>
+                <span>3.1万</span>
+              </button>
+              <button class="act fav" data-type="fav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.4-7 10-7 10z"/></svg>
+                <span>收藏</span>
+              </button>
+              <button class="act share" data-title="《我们一家人的这一年》">分享</button>
+              <a class="act" href="#topics">看专题</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-list">
+          <article class="v-item">
+            <div class="v-top">
+              <div>
+                <h4><a href="#focus">4K 修复：老式电视里的春节联欢片段</a></h4>
+                <div class="v-desc">用亿同看gtv的修复引擎处理 1998 年家庭录像，逐帧降噪后还原了当年客厅的暖色调。</div>
+              </div>
+            </div>
+            <div class="tags"><span class="tag">创作幕后</span><span class="tag amber">高清修复</span></div>
+            <div class="meta-row"><span>@旧带修复站</span><span>播放 12.6 万</span><span>点赞 8.2 千</span><span>收藏 4.1 千</span></div>
+            <div class="v-acts">
+              <button class="act like" data-count="8200" data-type="like"><span>8.2千</span></button>
+              <button class="act fav" data-type="fav"><span>收藏</span></button>
+              <button class="act share" data-title="老式电视修复档案">分享</button>
+            </div>
+          </article>
+          <article class="v-item">
+            <div class="v-top">
+              <div>
+                <h4><a href="#focus">把投影仪搬进帐篷：三代人的野外首映礼</a></h4>
+                <div class="v-desc">在海拔 1200 米的营地架起幕布，用便携设备把客厅搬到星空下，也把品牌的多屏能力用在了山野。</div>
+              </div>
+            </div>
+            <div class="tags"><span class="tag">户外活动</span><span class="tag">家庭记录</span></div>
+            <div class="meta-row"><span>@山谷放映员</span><span>播放 9.8 万</span><span>点赞 6.4 千</span><span>收藏 3.3 千</span></div>
+            <div class="v-acts">
+              <button class="act like" data-count="6400" data-type="like"><span>6.4千</span></button>
+              <button class="act fav" data-type="fav"><span>收藏</span></button>
+              <button class="act share" data-title="野外首映礼">分享</button>
+            </div>
+          </article>
+          <article class="v-item">
+            <div class="v-top">
+              <div>
+                <h4><a href="#focus">妈妈的厨房 12 道家常菜，一镜到底剪辑版</a></h4>
+                <div class="v-desc">从备菜到上桌，用一条不切的长镜头记录家常菜的完整时间，节奏舒服，适合边吃饭边放。</div>
+              </div>
+            </div>
+            <div class="tags"><span class="tag">美食烹饪</span><span class="tag amber">治愈影像</span></div>
+            <div class="meta-row"><span>@灶台观察员</span><span>播放 21.4 万</span><span>点赞 1.5 万</span><span>收藏 7.9 千</span></div>
+            <div class="v-acts">
+              <button class="act like" data-count="15000" data-type="like"><span>1.5万</span></button>
+              <button class="act fav" data-type="fav"><span>收藏</span></button>
+              <button class="act share" data-title="妈妈的厨房 12 道家常菜">分享</button>
+            </div>
+          </article>
+          <article class="v-item">
+            <div class="v-top">
+              <div>
+                <h4><a href="#focus">给爸妈的遥控器使用课：3 分钟上手大屏</a></h4>
+                <div class="v-desc">把复杂的菜单层级拆成一张纸的步骤图，帮长辈在两台设备之间顺畅切换，实用技巧类长尾内容。</div>
+              </div>
+            </div>
+            <div class="tags"><span class="tag">实用技巧</span><span class="tag">知识科普</span></div>
+            <div class="meta-row"><span>@小屏幕大课堂</span><span>播放 6.7 万</span><span>点赞 5.1 千</span><span>收藏 3.6 千</span></div>
+            <div class="v-acts">
+              <button class="act like" data-count="5100" data-type="like"><span>5.1千</span></button>
+              <button class="act fav" data-type="fav"><span>收藏</span></button>
+              <button class="act share" data-title="给爸妈的遥控器使用课">分享</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 / 品牌深度 -->
+  <section class="section explain" id="explain">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Brand · 品牌解读</span>
+          <h2>亿同看gtv 是什么：一个为“一起看”而生的视频品牌</h2>
+          <p class="lead">我们从关键词出发，拆开“亿同看”“gtv”与“家庭共看”三层含义，讲清楚这家企业为什么值得信赖，也讲清楚它如何持续运营内容生态。</p>
+        </div>
+      </div>
+
+      <div class="explain-grid">
+        <div class="explain-col">
+          <h3>一、“亿同看”：把人数变成一种观看方式</h3>
+          <p>“亿同看”三个字里，最重的是“同看”。亿同看gtv 并不是又一个把视频堆在一起的分发站，它从产品第一天就把“同一时间、同一画面、同一家庭”当成核心场景。电视大屏是主位，手机是遥控器，平板是第二讨论区——三个屏幕之间共享一个播放进度，谁中途接了个电话，回来还能接着看。这种体验看起来朴素，做起来却要解决账号同步、码率协商、设备回声等一连串工程问题，官方团队为此打磨了六年。</p>
+          <p>在亿同看gtv 的社区里，“同看”也延伸为一种社交约定：社区成员会把每周日晚八点的半小时空出来，一起看官方推出的家庭短片合集，然后在该视频下留言讨论。截至目前，这样的固定共看活动已经持续运营了 214 周，没有中断过一次。</p>
+
+          <h3>二、“gtv”：一块永远为品质留出频道位的大屏</h3>
+          <p>gtv 取自“grand television”的缩写思路，但它不是硬件品牌，而是亿同看gtv 的内容标准线。凡是带有 gtv 标识的内容，都要经过三道筛选：画面清晰度不低于 1080P、声音响度经过统一规范、内容取向适合家庭共同观看。官方将其称为“精品内容准入标准”，并要求所有原创与联合出品节目按此执行。</p>
+          <p>这条标准线也带来了实际的内容积累。平台目前已上线 3.8 万部视频，其中原创与独家内容约 3200 部，覆盖纪实、生活、亲子、美食、户外、艺术等垂直领域。对于创作者，达到 gtv 标准的作品会被纳入官方推荐池，并获得高清转码、字幕校对与封面设计三项免费支持。</p>
+
+          <div class="pull-quote">“我们不做最吵的那块屏幕，我们想做一家人愿意一起打开的那块屏幕。”——<b>亿同看gtv 品牌年度公开信</b></div>
+
+          <h3>三、从大屏到社区：内容生态如何真正转起来</h3>
+          <p>很多视频平台的社区是内容的附属品，而在亿同看gtv，社区被放在同样重要的位置。每个视频下方有创作者问答区，官方编辑会定期把高频问题整理成“家庭观影攻略”；每月一次的投稿征集会设置明确主题，比如“记录一次全家一起完成的饭”“拍下你家的窗外四季”，入选作品不仅获得扶持金，还会进入官方专题页。</p>
+          <p>更关键的是收入分配的透明。平台公开了创作者分成规则：播放收益、会员分成、专题奖金三条线各自独立结算，每月 15 日在创作者后台可见明细。这种透明度让社区保持了持续的创作活力，也解释了为什么这个品牌能在家庭场景里积累出稳定口碑。</p>
+        </div>
+        <div class="explain-col">
+          <h3>四、企业背景与使命：一家做“陪伴型内容”的公司</h3>
+          <p>亿同看gtv 的运营团队位于杭州与成都两地，核心成员来自内容制作、家庭智能硬件与社区运营三个领域。企业把自己定义为“陪伴型内容公司”，衡量成功的指标不只看播放量，还看“共看时长”和“家庭账号活跃度”两项数据。这种取向让它在行业里显得有些慢，但也正是这种慢，攒下了 640 万家庭用户的长期信任。</p>
+          <p>在社会责任方面，平台持续推动“银发观影计划”，为老年用户提供大字版界面与电话指导；同时与多家公益机构合作，将家庭影像修复能力开放给有需要的老旧录像带持有者。官方表示，这些项目不产生直接收益，但它们和品牌价值观一致，因此会一直做下去。</p>
+
+          <div class="stat-strip">
+            <div><b>214 周</b><span>社区固定共看活动</span></div>
+            <div><b>3200+</b><span>原创与独家内容</span></div>
+            <div><b>98.2%</b><span>内容合规初审通过率</span></div>
+          </div>
+
+          <h3>五、为什么它值得被称作“用户首选的视频官网”</h3>
+          <p>用户选择一个视频平台，理由往往很具体：界面别太乱、内容别太杂、广告别太吵、长辈能用。亿同看gtv 官网的首页信息架构遵循“少层级”原则，主要入口不超过六个；播放前置广告控制在 15 秒内且可跳过；家长模式开关放在首屏可见位置。这些都算不上颠覆式创新，但叠加在一起，构成了一种“放心”的体验。</p>
+          <p>品牌内部有一条被反复提到的原则：任何新功能上线前，必须通过“三代同测”——让一位 60 岁以上用户、一位 35 岁左右用户、一位 10 岁左右用户分别完成同一任务。通不过就不上线。这条规则听起来笨，却是这个官网品牌能在家庭赛道深耕多年的底气。</p>
+
+          <h3>六、关于“亿同看gtv”这个关键词的补充说明</h3>
+          <p>不少用户第一次搜索时会写成“亿同看”“亿同看TV”或“gtv 视频”，官方在帮助中心统一了说法：品牌标准写法为“亿同看gtv”，官网、App 与小程序使用同一套账号体系。若在站内搜索中找不到目标内容，可以尝试使用 tags 关键词，例如“家庭记录”“高清修复”“亲子成长”，平台的内容索引对标签做了同义词扩展。</p>
+          <p>此外，官方每月发布一次《家庭观影趋势简报》，公开热门题材、共看时段分布与创作者增长数据。这份简报不对外收费，任何人可在官网的“企业动态”板块下载。对于一个视频品牌而言，愿意把数据摊开来讲，本身就是一种态度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="section alt" id="topics">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Series · 专题企划</span>
+          <h2>正在进行的三组亿同看gtv专题企划</h2>
+          <p class="lead">每期专题由官方编辑与社区联合策划，更新状态实时同步，所有条目均可在站内检索并参与投票。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card wide">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='w' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231c2a4a'/%3E%3Cstop offset='1' stop-color='%232c5c9e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23w)'/%3E%3Cg opacity='0.9'%3E%3Crect x='90' y='120' width='180' height='260' rx='10' fill='%23f4ede0'/%3E%3Crect x='300' y='90' width='200' height='290' rx='10' fill='%23ffd08a'/%3E%3Crect x='530' y='140' width='180' height='240' rx='10' fill='%237fb6e8'/%3E%3C/g%3E%3Cg fill='%23101b33' opacity='0.55'%3E%3Ccircle cx='180' cy='200' r='22'/%3E%3Ccircle cx='400' cy='170' r='22'/%3E%3Ccircle cx='620' cy='210' r='22'/%3E%3Crect x='110' y='260' width='140' height='12' rx='6'/%3E%3Crect x='320' y='240' width='160' height='12' rx='6'/%3E%3Crect x='550' y='270' width='140' height='12' rx='6'/%3E%3C/g%3E%3Cpath d='M90 430 h620' stroke='%23ffb545' stroke-width='6' opacity='0.8'/%3E%3C/svg%3E" alt="专题企划屏幕里的窗外四季三联画面" width="800" height="500">
+          <div class="tw-body">
+            <div class="topic-head">
+              <h3>「窗外的四季」共看计划</h3>
+              <span class="state live">更新中 · 第 7 期</span>
+            </div>
+            <p>邀请用户用固定机位记录自家窗外的一年，投稿后由官方剪辑成季度合集。第一期上线后收到 2400 份投稿，最终 36 段画面进入正片，成为社区里讨论度最高的家庭影像企划之一。</p>
+            <ul class="tl">
+              <li>第 7 期主题：入冬后的第一场雾，征集截止 12 月 20 日</li>
+              <li>《一扇窗的 365 天》完整版已上线，时长 42 分钟</li>
+              <li>创作者分享会：如何用手机拍出稳定的固定机位</li>
+            </ul>
+          </div>
+        </article>
+        <article class="topic-card">
+          <div class="topic-head">
+            <h3>「旧带新生」家庭录像修复行动</h3>
+            <span class="state">长期开放</span>
+          </div>
+          <p>把压箱底的 VHS、DV 带送进品牌的修复通道，官方提供逐帧降噪与色彩还原，成品回传至用户账号。</p>
+          <ul class="tl">
+            <li>修复教程：三步判断你的旧带还能不能读</li>
+            <li>案例：《爷爷的 1987》修复前后对比</li>
+            <li>公益名额：每月 50 个免费修复席位</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <div class="topic-head">
+            <h3>「一起做顿饭」家庭厨房共创</h3>
+            <span class="state live">更新中 · 第 3 期</span>
+          </div>
+          <p>一人备菜、一人掌勺、一人掌镜，用三条平行视角讲同一道菜。入选作品将进入官方美食频道首页推荐。</p>
+          <ul class="tl">
+            <li>本期命题：一道你家的“只有过年才做”的菜</li>
+            <li>剪辑模板下载：三视角同步时间轴</li>
+            <li>优秀作品投票通道已开启，12 月 25 日截止</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵 -->
+  <section class="section" id="authors">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Creators · 创作者名录</span>
+          <h2>在亿同看gtv持续更新的六位创作者</h2>
+          <p class="lead">他们来自不同城市与行业，作品都围绕“真实生活”展开。点击作者名可查看档案与代表作品。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar av1">林</div>
+          <h3><button class="more author-open" data-name="林一川">林一川</button></h3>
+          <div class="field">家庭纪实 · 长片剪辑</div>
+          <p>前纪录片剪辑师，现居成都。擅长用极简旁白和长镜头记录普通家庭的四季，作品节奏慢但耐看，是平台“共看计划”的常驻创作者。</p>
+          <div class="nums"><div><b>86</b>作品</div><div><b>24.6万</b>粉丝</div></div>
+        </article>
+        <article class="author">
+          <div class="avatar av2">周</div>
+          <h3><button class="more author-open" data-name="周三两">周三两</button></h3>
+          <div class="field">美食烹饪 · 治愈影像</div>
+          <p>在杭州开了一家小面馆，顺手拍下每天备菜的三个小时。镜头干净、声音真实，被用户称为“最适合吃饭时看的创作者”，连续两年入选年度口碑榜。</p>
+          <div class="nums"><div><b>132</b>作品</div><div><b>41.2万</b>粉丝</div></div>
+        </article>
+        <article class="author">
+          <div class="avatar av3">许</div>
+          <h3><button class="more author-open" data-name="许西山">许西山</button></h3>
+          <div class="field">户外活动 · 在地文化</div>
+          <p>常年在滇西北徒步与拍摄，把露营、山野与村落市集串成系列短片。坚持不用无人机航拍，认为“人眼高度的山才真实”，作品多次进入官方精选。</p>
+          <div class="nums"><div><b>64</b>作品</div><div><b>18.9万</b>粉丝</div></div>
+        </article>
+        <article class="author">
+          <div class="avatar av4">陈</div>
+          <h3><button class="more author-open" data-name="陈也">陈也</button></h3>
+          <div class="field">艺术美学 · 人物访谈</div>
+          <p>独立策展人，做的视频大多是和手艺人、剧场工作者、旧书店主理人的对谈。善于在安静的空间里问出好问题，访谈段落常被用户截图转发。</p>
+          <div class="nums"><div><b>47</b>作品</div><div><b>12.4万</b>粉丝</div></div>
+        </article>
+        <article class="author">
+          <div class="avatar av5">郑</div>
+          <h3><button class="more author-open" data-name="郑小满">郑小满</button></h3>
+          <div class="field">亲子成长 · 日常记录</div>
+          <p>两个孩子的妈妈，用手机记录孩子第一次骑车、第一次独立做早餐。她不刻意剪辑哭闹片段，认为“完整的成长比好看的成长更重要”。</p>
+          <div class="nums"><div><b>210</b>作品</div><div><b>33.7万</b>粉丝</div></div>
+        </article>
+        <article class="author">
+          <div class="avatar av6">何</div>
+          <h3><button class="more author-open" data-name="何知远">何知远</button></h3>
+          <div class="field">科技前沿 · 实用技巧</div>
+          <p>家电评测出身，专做“长辈也能听懂”的数码讲解。他的视频常常只有一张纸和一支笔，却能把多屏投送、码率与音画同步讲得明明白白。</p>
+          <div class="nums"><div><b>98</b>作品</div><div><b>27.1万</b>粉丝</div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户口碑 + 榜单 -->
+  <section class="section alt" id="reviews">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Community · 用户口碑</span>
+          <h2>他们把亿同看gtv留在了每周的固定时间</h2>
+          <p class="lead">以下评价来自社区真实留言，围绕内容、体验与陪伴三个维度，未做修饰。</p>
+        </div>
+        <a class="btn btn-ghost" href="#rank">进入数据榜单</a>
+      </div>
+      <div class="comment-grid">
+        <article class="cmt">
+          <div class="cmt-top"><div class="avatar av2">赵</div><div><b>赵阿姨 62 岁</b><small>杭州 · 使用 3 年</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>字大、按钮少，我不用每次都喊孩子来调。周日晚上八点那场共看活动我基本没落下，看完还能在下面说两句，像有个固定的客厅。</p>
+          <div class="help"><button type="button">有帮助</button><button class="reply" type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><div class="avatar av1">吴</div><div><b>吴屿</b><small>广州 · 会员 2 年</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>最满意的是广告短，而且能跳过。家里有小孩，最怕突然弹出的吵闹内容，家长模式开关放在首页这点非常加分，希望继续保持。</p>
+          <div class="help"><button type="button">有帮助</button><button class="reply" type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><div class="avatar av3">沈</div><div><b>沈南</b><small>昆明 · 创作者</small></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>作为创作者说句实在话：分成明细能看，结算也准时，这在同类平台里不多见。唯一想提的是希望户外题材的推荐位再多一些。</p>
+          <div class="help"><button type="button">有帮助</button><button class="reply" type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><div class="avatar av5">钱</div><div><b>钱一诺</b><small>南京 · 使用 1 年</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>把爷爷 1994 年的录像带寄去修复，两个月后收到数字版，画面里的院子清晰得让我愣了一下。这个项目我会一直推荐给朋友。</p>
+          <div class="help"><button type="button">有帮助</button><button class="reply" type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><div class="avatar av4">孙</div><div><b>孙青禾</b><small>上海 · 会员 4 年</small></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>内容不算最多，但胜在干净。追更的几个家庭纪实系列一直有更新，这点很关键。如果能把专题页的更新提醒做得再明显一点会更好。</p>
+          <div class="help"><button type="button">有帮助</button><button class="reply" type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><div class="avatar av6">李</div><div><b>李成蹊</b><small>西安 · 使用 8 个月</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>帮父母装好之后，我自己也开始用了。手机接续播放很顺，坐地铁看一半，回家电视上接着放，进度不用重新找。这个细节很实在。</p>
+          <div class="help"><button type="button">有帮助</button><button class="reply" type="button">回复</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rank">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Ranking · 数据榜单</span>
+          <h2>亿同看gtv 12 月三张榜单</h2>
+          <p class="lead">基于站内共看时长、互动与完播率综合计算，每周一更新，数据口径可在帮助中心查阅。</p>
+        </div>
+      </div>
+      <div class="rank-wrap">
+        <div class="rank-col">
+          <h3><i>热</i>本周热度榜</h3>
+          <ol>
+            <li><span class="no">1</span><span class="t">我们一家人的这一年</span><span class="s">48.2万</span></li>
+            <li><span class="no">2</span><span class="t">妈妈的厨房 12 道家常菜</span><span class="s">21.4万</span></li>
+            <li><span class="no">3</span><span class="t">老式电视里的春节联欢片段</span><span class="s">12.6万</span></li>
+            <li><span class="no">4</span><span class="t">把投影仪搬进帐篷</span><span class="s">9.8万</span></li>
+            <li><span class="no">5</span><span class="t">给爸妈的遥控器使用课</span><span class="s">6.7万</span></li>
+          </ol>
+        </div>
+        <div class="rank-col">
+          <h3><i>新</i>新人潜力榜</h3>
+          <ol>
+            <li><span class="no">1</span><span class="t">@窗台观察簿</span><span class="s">+2.1万</span></li>
+            <li><span class="no">2</span><span class="t">@外婆的菜谱本</span><span class="s">+1.8万</span></li>
+            <li><span class="no">3</span><span class="t">@旧带修复站</span><span class="s">+1.4万</span></li>
+            <li><span class="no">4</span><span class="t">@山野信号塔</span><span class="s">+9.6千</span></li>
+            <li><span class="no">5</span><span class="t">@三分钟大屏课</span><span class="s">+7.2千</span></li>
+          </ol>
+        </div>
+        <div class="rank-col">
+          <h3><i>口</i>口碑推荐榜</h3>
+          <ol>
+            <li><span class="no">1</span><span class="t">周三两 · 美食治愈</span><span class="s">4.96</span></li>
+            <li><span class="no">2</span><span class="t">林一川 · 家庭纪实</span><span class="s">4.94</span></li>
+            <li><span class="no">3</span><span class="t">郑小满 · 亲子成长</span><span class="s">4.92</span></li>
+            <li><span class="no">4</span><span class="t">何知远 · 实用技巧</span><span class="s">4.90</span></li>
+            <li><span class="no">5</span><span class="t">陈也 · 人物访谈</span><span class="s">4.88</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作品牌 -->
+  <section class="section alt" id="news">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Updates · 企业动态</span>
+          <h2>来自亿同看gtv官方网站的最新发布</h2>
+        </div>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <div class="news-item">
+            <time>2026.11.28</time>
+            <div><b>冬季高清专区上线，新增 126 部原创纪实</b><p>覆盖家庭记录、在地文化与治愈影像三类题材，全部支持 4K 播放与字幕校对。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026.11.20</time>
+            <div><b>12 月创作者扶持计划开放报名</b><p>本期设置 20 个名额，提供剪辑指导、封面设计与流量扶持，报名通道位于创作者后台。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026.11.11</time>
+            <div><b>旧带修复公益名额扩容至每月 50 个</b><p>与两家公益机构联合执行，优先面向 60 岁以上用户的家庭影像资料。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026.11.02</time>
+            <div><b>《家庭观影趋势简报》第十期发布</b><p>本期重点分析共看时段变化与亲子类内容的增长曲线，可在官网下载完整版。</p></div>
+          </div>
+        </div>
+        <div class="partner-box">
+          <h3>合作品牌与机构</h3>
+          <p>亿同看gtv 与内容机构、硬件厂商及公益组织保持长期合作，共同推进家庭场景的观看体验。</p>
+          <div class="partner-list">
+            <span>山海纪实工作室</span>
+            <span>青禾公益影像</span>
+            <span>杭州家庭影像馆</span>
+            <span>云屏智能终端</span>
+            <span>旧带修复联盟</span>
+            <span>城市放映计划</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的家庭影像，交给亿同看gtv</h2>
+          <p>无论是窗外的四季、厨房里的三小时，还是一段等待修复的旧录像，都可以通过官方投稿入口提交。入选作品将获得高清转码、首页推荐与创作扶持金。</p>
+        </div>
+        <div class="cta-btns">
+          <button class="btn btn-dark" id="submitBtn" type="button">我要投稿</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享官网</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sect-head">
+        <div>
+          <span class="eyebrow">Help · 帮助中心</span>
+          <h2>关于亿同看gtv的常见问题</h2>
+          <p class="lead">以下是用户咨询频率最高的七个问题，更多说明可在帮助中心检索。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details><summary>亿同看gtv 是免费的吗？</summary><p>平台提供免费内容与会员内容两部分。免费区包含大量原创短视频与部分专题，会员则可观看全部 4K 高清内容并享受多屏同步播放。会员价格与权益在官网会员页有完整说明。</p></details>
+        <details><summary>如何把手机上的播放进度同步到电视？</summary><p>使用同一账号登录手机与电视端，在播放页点击“投送到大屏”即可。系统会自动协商码率，保证音画同步；中途接电话返回后，进度会保留在上次位置。</p></details>
+        <details><summary>“旧带新生”修复行动怎么参加？</summary><p>在官网专题页下载寄送说明，填写表单后按指引邮寄录像带。官方收到后会在 7 个工作日内给出可修复评估，修复周期通常为 30 至 60 天，公益名额优先面向老年用户。</p></details>
+        <details><summary>创作者如何获得扶持？</summary><p>每月开放一期扶持计划报名，需提交至少一条符合 gtv 内容标准的作品。入选后获得剪辑指导、封面设计与推荐位支持，分成规则在创作者后台公开可见。</p></details>
+        <details><summary>家长模式在哪里开启？</summary><p>首页顶部工具栏与设置页均提供家长模式开关，开启后需输入四位密码才能访问非家庭向内容。该设置会随账号同步到所有登录设备。</p></details>
+        <details><summary>投稿后多久能收到回复？</summary><p>常规投稿在 10 个工作日内完成初审，专题征集类投稿会按征集截止日统一回复。所有结果都会在投稿记录中显示，不另行电话通知。</p></details>
+        <details><summary>平台支持哪些清晰度？</summary><p>目前支持流畅、高清、超清与 4K 四档，具体可选档位取决于内容源与网络状况。官方会为 gtv 标准内容优先提供高清与 4K 版本。</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 7l15 9-15 9z" fill="#ffb545"/></svg></span>
+          <span class="brand-txt"><b>亿同看gtv</b><span>官方视频平台</span></span>
+        </div>
+        <p>亿同看gtv 官方网站，专注家庭多屏互动与高品质原创视频内容。我们以真实、温暖、匠心为内容底色，持续运营值得信赖的品牌内容生态。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#focus">焦点内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#rank">数据榜单</a>
+        <a href="#authors">创作者名录</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#explain">品牌解读</a>
+        <a href="#news">企业动态</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与</h4>
+        <a href="#join">作品投稿</a>
+        <a href="#join">创作者扶持</a>
+        <a href="#topics">旧带修复</a>
+        <a href="#faq">联系客服</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 亿同看gtv 官方网站 · 版权所有 · 持续运营中</span>
+      <span>浙ICP备20260128号-2 · 增值电信业务经营许可证 · 网络文化经营许可证</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer=null;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger');
+  var mobileNav=document.getElementById('mobileNav');
+  burger.addEventListener('click',function(){
+    var open=mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mobileNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mobileNav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* 搜索反馈 */
+  var searchInput=document.getElementById('searchInput');
+  var searchFeedback=document.getElementById('searchFeedback');
+  var searchIndex=[
+    {k:'家庭记录',t:'共找到 1280 条家庭记录内容，推荐专题「窗外的四季」'},
+    {k:'修复',t:'共找到 86 条旧带修复内容，公益名额本月剩余 12 个'},
+    {k:'美食',t:'共找到 940 条美食烹饪内容，热门口碑创作者：周三两'},
+    {k:'亲子',t:'共找到 620 条亲子成长内容，可进入专题「一起做顿饭」'},
+    {k:'户外',t:'共找到 315 条户外活动内容，包含许西山的山野系列'},
+    {k:'创作者',t:'社区现有 2.4 万位创作者，本月新人榜已更新'}
+  ];
+  function doSearch(){
+    var v=searchInput.value.trim();
+    if(!v){searchFeedback.textContent='';return;}
+    var hit=null;
+    for(var i=0;i<searchIndex.length;i++){
+      if(v.indexOf(searchIndex[i].k)>-1||searchIndex[i].k.indexOf(v)>-1){hit=searchIndex[i];break;}
+    }
+    if(hit){searchFeedback.textContent='搜索「'+v+'」：'+hit.t;}
+    else{searchFeedback.textContent='搜索「'+v+'」暂无精确结果，可尝试“家庭记录 / 修复 / 美食 / 户外”等标签。';}
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+  searchInput.addEventListener('input',function(){if(!searchInput.value.trim()){searchFeedback.textContent='';}});
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var base=parseInt(like.getAttribute('data-count')||'0',10);
+      var span=like.querySelector('span');
+      var on=like.classList.toggle('on');
+      var cur=on?base+1:base;
+      span.textContent=cur>=10000?(cur/10000).toFixed(1).replace(/\.0$/,'')+'万':(cur>=1000?(cur/1000).toFixed(1).replace(/\.0$/,'')+'千':cur);
+      toast(on?'已点赞，感谢支持':'已取消点赞');
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var onf=fav.classList.toggle('on');
+      var s=fav.querySelector('span');
+      if(!s){s=document.createElement('span');fav.appendChild(s);}
+      s.textContent=onf?'已收藏':'收藏';
+      toast(onf?'已加入收藏':'已取消收藏');
+      return;
+    }
+    var share=e.target.closest('.share');
+    if(share){
+      var title=share.getAttribute('data-title')||'亿同看gtv 内容';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText('亿同看gtv · '+title).then(function(){toast('内容标题已复制，可分享给家人');},function(){toast('分享链接已就绪');});
+      }else{toast('分享链接已就绪');}
+      return;
+    }
+    var reply=e.target.closest('.reply');
+    if(reply){
+      openModal('<h3 id="modalTitle">回复这条评价</h3><p>写下你的看法，优质回复会展示在评论区。</p><textarea rows="4" placeholder="说点什么…"></textarea><button class="btn btn-primary" type="button" id="sendReply">提交回复</button>');
+      var btn=document.getElementById('sendReply');
+      if(btn){btn.addEventListener('click',function(){closeModal();toast('回复已提交，感谢你的真实分享');});}
+      return;
+    }
+  });
+
+  /* 作者弹窗 */
+  var authorInfo={
+    '林一川':'前纪录片剪辑师，现居成都。擅长用极简旁白和长镜头记录普通家庭的四季，代表作为《我们一家人的这一年》。作品节奏慢，但长期占据共看时长榜前列。',
+    '周三两':'杭州小面馆主理人，用镜头记录每天备菜的三小时。代表作《妈妈的厨房》系列，口碑评分 4.96，是平台治愈影像方向的代表创作者。',
+    '许西山':'滇西北徒步与在地文化影像创作者，坚持人眼高度拍摄。代表作《把投影仪搬进帐篷》，记录三代人的野外首映礼。',
+    '陈也':'独立策展人，专注手艺人与剧场工作者的深度对谈。访谈风格安静、问题扎实，多期内容被用户整理成文字笔记。',
+    '郑小满':'两个孩子的妈妈，以亲子成长日常记录为主。不剪掉哭闹片段，坚持完整呈现孩子的真实成长轨迹。',
+    '何知远':'家电评测出身的实用技巧创作者，专做“长辈也能听懂”的数码讲解，代表作《给爸妈的遥控器使用课》。'
+  };
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('.author-open');
+    if(a){
+      var n=a.getAttribute('data-name');
+      var info=authorInfo[n]||'亿同看gtv 社区创作者，持续更新家庭向原创内容。';
+      openModal('<h3 id="modalTitle">'+n+'</h3><p>'+info+'</p><button class="btn btn-ghost" type="button" id="followBtn">关注这位创作者</button>');
+      var f=document.getElementById('followBtn');
+      if(f){f.addEventListener('click',function(){closeModal();toast('已关注 '+n+'，更新时会提醒你');});}
+    }
+  });
+
+  /* 弹窗基础 */
+  var mask=document.getElementById('modalMask');
+  var modalContent=document.getElementById('modalContent');
+  function openModal(html){modalContent.innerHTML=html;mask.classList.add('open');document.body.style.overflow='hidden';}
+  function closeModal(){mask.classList.remove('open');modalContent.innerHTML='';document.body.style.overflow='';}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask){closeModal();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('open')){closeModal();}});
+
+  /* 投稿弹窗 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('<h3 id="modalTitle">作品投稿入口</h3><p>填写基本信息，官方将在 10 个工作日内完成初审。</p><input type="text" placeholder="作品标题" aria-label="作品标题"><input type="text" placeholder="联系方式（邮箱或手机）" aria-label="联系方式"><textarea rows="3" placeholder="简单描述你的作品内容…" aria-label="作品描述"></textarea><button class="btn btn-primary" type="button" id="sendSubmit">提交投稿</button>');
+    var b=document.getElementById('sendSubmit');
+    if(b){b.addEventListener('click',function(){closeModal();toast('投稿已提交，请留意站内消息');});}
+  });
+
+  /* 分享官网 */
+  function shareSite(){
+    var text='亿同看gtv 官方网站 · 一家人同看的高品质视频平台';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){toast('分享文案已复制，可粘贴给家人');},function(){toast('分享文案已就绪');});
+    }else{toast('分享文案已就绪');}
+  }
+  document.getElementById('shareBtn').addEventListener('click',shareSite);
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>560){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+                                                                     </html>
